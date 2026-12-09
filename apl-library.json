@@ -1,20 +1,20 @@
 {
-  "name": "pyasciiengine",
-  "package": "pyAsciiEngine",
-  "version": "1.0.0",
-  "title": "مكتبة pyasciiengine — مكتبة pyAsciiEngine للغة APL للغة APL",
-  "description": "مكتبة pyAsciiEngine للغة APL. كلمات عربية للغة APL تلف حزمة pyAsciiEngine.",
-  "entry": "pyasciiengine_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyAsciiEngine"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyasciiengine"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyasciiengine"
+ "name": "pyasciiengine",
+ "package": "pyAsciiEngine",
+ "version": "1.0.0",
+ "title": "مكتبة pyasciiengine للغة APL",
+ "description": "مكتبة pyAsciiEngine للغة APL. كلمات عربية للغة APL تلف حزمة pyAsciiEngine.",
+ "entry": "pyasciiengine_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyAsciiEngine"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyasciiengine"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyasciiengine"
 }
